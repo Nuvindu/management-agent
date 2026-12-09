@@ -34,7 +34,7 @@ All configuration is environment variables. The engine's URL and key, and a mode
 | `LLM_PROVIDER_URL` / `LLM_PROVIDER_KEY` | — | Injected by Agent Manager; required when `USE_LLM_PROVIDER=true` |
 | `ADDITIONAL_GUIDANCE` | *(empty)* | Extra prompt text appended verbatim |
 | `AGENT_VERSION` | `dev` | Echoed in `/health` and chat responses |
-| `PORT` | `8000` | The port to serve on, for a local run beside something already on 8000 |
+| `AGENT_PORT` | `8000` | The port to serve on, for a local run beside something already on 8000. Not `PORT`: Agent Manager's run image sets that to 8080 |
 
 When the engine is attached to the agent as an Agent Manager MCP proxy, set its **Environment Variable Names** to `CONTEXT_ENGINE_MCP_URL` and `CONTEXT_ENGINE_API_KEY`. Agent Manager then writes them per environment, and the agent never holds the engine's own key.
 
